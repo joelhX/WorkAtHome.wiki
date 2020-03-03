@@ -1,1 +1,2 @@
-Welcome to the WorkAtHome wiki!
+https://pasteboard.co/IXmWlMT.png
+
